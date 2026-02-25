@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-parser-framework"
+version = "1.0.0"
+description = "Pluggable Resume Parsing Framework with ML extraction"
+requires-python = ">=3.9"
+dependencies = [
+    "pdfplumber==0.11.4",
+    "python-docx==1.1.2",
+    "spacy==3.7.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--cov=src --cov-report=term-missing"
+
+[tool.black]
+line-length = 88
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["tests/*"]

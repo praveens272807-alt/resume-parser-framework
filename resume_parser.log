@@ -1,0 +1,1096 @@
+2026-02-25 09:58:03 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 09:58:03 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 09:58:03 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 10:01:10 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 10:01:10 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:01:10 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:10 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:01:10 | INFO     | src.resume_parser.framework.main | parse_resume() called: tests/fixtures/sample_resumes/Praveen_ML_Engineer.docx
+2026-02-25 10:01:10 | DEBUG    | src.resume_parser.parsers.base | File validated: /Users/praveenkumarsravanam/resume-parser-framework/tests/fixtures/sample_resumes/Praveen_ML_Engineer.docx (36419 bytes)
+2026-02-25 10:01:10 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: tests/fixtures/sample_resumes/Praveen_ML_Engineer.docx
+2026-02-25 10:01:10 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 45 paragraphs, 8 tables, 19576 chars
+2026-02-25 10:01:10 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 19576 chars
+2026-02-25 10:01:10 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: E-Mail: praveens272807@gmail.com
+2026-02-25 10:01:10 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: Mobile: +1(647) 367-4959
+2026-02-25 10:01:10 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:10 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Pandas' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SciPy' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Terraform' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'HBase' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Deep Learning' [WORK_OF_ART]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'RNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SQL' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS S3' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'RNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Computer Vision' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Pandas' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS S3' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'RNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Computer Vision' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Pandas' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'YOLO' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Flask' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'YOLO' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Flask' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Oracle SQL' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Oracle SQL' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'JavaScript' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'JavaScript' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 56 skills: ['agile', 'aws', 'aws ec2', 'aws eks', 'aws lambda', 'aws s3', 'cassandra', 'cnn', 'databricks', 'deep learning', 'django', 'docker', 'dynamodb', 'flask', 'gcp', 'generative ai', 'gpt', 'grafana', 'hbase', 'javascript', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'knn', 'kubernetes', 'llm', 'lstm', 'machine learning', 'matplotlib', 'mlops', 'mongodb', 'mysql', 'numpy', 'oracle sql', 'pandas', 'postgresql', 'python', 'pytorch', 'r', 'random forest', 'rnn', 'scala', 'scipy', 'seaborn', 'snowflake', 'spark', 'splunk', 'spring boot', 'sql', 'svm', 'tableau', 'tensorflow', 'vertex ai', 'xgboost']
+2026-02-25 10:01:11 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 60 skills: ['agile', 'aws', 'aws ec2', 'aws eks', 'aws lambda', 'aws s3', 'cassandra', 'cnn', 'computer vision', 'databricks', 'deep learning', 'django', 'docker', 'dynamodb', 'flask', 'gcp', 'generative ai', 'gpt', 'grafana', 'hbase', 'javascript', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'knn', 'kubernetes', 'llm', 'lstm', 'machine learning', 'matplotlib', 'mlops', 'mongodb', 'mysql', 'nlp', 'numpy', 'oracle sql', 'pandas', 'postgresql', 'python', 'pytorch', 'r', 'random forest', 'rnn', 'scala', 'scipy', 'seaborn', 'snowflake', 'spark', 'splunk', 'spring boot', 'sql', 'svm', 'tableau', 'tensorflow', 'terraform', 'vertex ai', 'xgboost', 'yolo']
+2026-02-25 10:01:11 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=60
+2026-02-25 10:01:11 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['agile', 'aws', 'aws ec2', 'aws eks', 'aws lambda', 'aws s3', 'cassandra', 'cnn', 'computer vision', 'databricks', 'deep learning', 'django', 'docker', 'dynamodb', 'flask', 'gcp', 'generative ai', 'gpt', 'grafana', 'hbase', 'javascript', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'knn', 'kubernetes', 'llm', 'lstm', 'machine learning', 'matplotlib', 'mlops', 'mongodb', 'mysql', 'nlp', 'numpy', 'oracle sql', 'pandas', 'postgresql', 'python', 'pytorch', 'r', 'random forest', 'rnn', 'scala', 'scipy', 'seaborn', 'snowflake', 'spark', 'splunk', 'spring boot', 'sql', 'svm', 'tableau', 'tensorflow', 'terraform', 'vertex ai', 'xgboost', 'yolo']}
+2026-02-25 10:01:11 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:01:11 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:11 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:01:11 | INFO     | src.resume_parser.framework.main | parse_resume() called: tests/fixtures/sample_resumes/Praveen_ML_Engineer.pdf
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.parsers.base | File validated: /Users/praveenkumarsravanam/resume-parser-framework/tests/fixtures/sample_resumes/Praveen_ML_Engineer.pdf (711170 bytes)
+2026-02-25 10:01:11 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: tests/fixtures/sample_resumes/Praveen_ML_Engineer.pdf
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 2767 chars
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 2783 chars
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.parsers.pdf | Page 3: extracted 2923 chars
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.parsers.pdf | Page 4: extracted 2618 chars
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.parsers.pdf | Page 5: extracted 1308 chars
+2026-02-25 10:01:11 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 5 pages, 12407 chars total
+2026-02-25 10:01:11 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 12407 chars
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: E-Mail: praveens272807@gmail.com
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: Mobile: +1(647) 367-4959
+2026-02-25 10:01:11 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:11 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Pandas' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SciPy' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Terraform' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'HBase' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'RNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SQL' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS S3' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'RNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Computer Vision' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'KNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Pandas' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'YOLO' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Flask' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Oracle SQL' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'JavaScript' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [ORG]
+2026-02-25 10:01:11 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Keras' [ORG]
+2026-02-25 10:01:11 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 56 skills: ['agile', 'aws', 'aws ec2', 'aws eks', 'aws lambda', 'aws s3', 'cnn', 'databricks', 'deep learning', 'django', 'docker', 'dynamodb', 'flask', 'gcp', 'generative ai', 'gpt', 'grafana', 'hbase', 'javascript', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'knn', 'kubernetes', 'llm', 'lstm', 'machine learning', 'matplotlib', 'mlops', 'mongodb', 'mysql', 'numpy', 'oracle sql', 'pandas', 'plotly', 'postgresql', 'python', 'pytorch', 'r', 'random forest', 'rnn', 'scala', 'scipy', 'seaborn', 'snowflake', 'spark', 'splunk', 'spring boot', 'sql', 'svm', 'tableau', 'tensorflow', 'vertex ai', 'xgboost']
+2026-02-25 10:01:11 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 60 skills: ['agile', 'aws', 'aws ec2', 'aws eks', 'aws lambda', 'aws s3', 'cnn', 'computer vision', 'databricks', 'deep learning', 'django', 'docker', 'dynamodb', 'flask', 'gcp', 'generative ai', 'gpt', 'grafana', 'hbase', 'javascript', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'knn', 'kubernetes', 'llm', 'lstm', 'machine learning', 'matplotlib', 'mlops', 'mongodb', 'mysql', 'nlp', 'numpy', 'oracle sql', 'pandas', 'plotly', 'postgresql', 'python', 'pytorch', 'r', 'random forest', 'rnn', 'scala', 'scipy', 'seaborn', 'snowflake', 'spark', 'splunk', 'spring boot', 'sql', 'svm', 'tableau', 'tensorflow', 'terraform', 'vertex ai', 'xgboost', 'yolo']
+2026-02-25 10:01:11 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=60
+2026-02-25 10:01:11 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['agile', 'aws', 'aws ec2', 'aws eks', 'aws lambda', 'aws s3', 'cnn', 'computer vision', 'databricks', 'deep learning', 'django', 'docker', 'dynamodb', 'flask', 'gcp', 'generative ai', 'gpt', 'grafana', 'hbase', 'javascript', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'knn', 'kubernetes', 'llm', 'lstm', 'machine learning', 'matplotlib', 'mlops', 'mongodb', 'mysql', 'nlp', 'numpy', 'oracle sql', 'pandas', 'plotly', 'postgresql', 'python', 'pytorch', 'r', 'random forest', 'rnn', 'scala', 'scipy', 'seaborn', 'snowflake', 'spark', 'splunk', 'spring boot', 'sql', 'svm', 'tableau', 'tensorflow', 'terraform', 'vertex ai', 'xgboost', 'yolo']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 1011 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 1011 chars total
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Flask' [ORG]
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 34 skills: ['aws', 'aws ec2', 'azure', 'bert', 'cnn', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=34
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'cnn', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_word_full_pipeline0/Praveen_ML_Engineer.docx
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_word_full_pipeline0/Praveen_ML_Engineer.docx (12 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_word_full_pipeline0/Praveen_ML_Engineer.docx
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 27 paragraphs, 0 tables, 1006 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1006 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Flask' [ORG]
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 34 skills: ['aws', 'aws ec2', 'azure', 'bert', 'cnn', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=34
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'cnn', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_to_json_output_matches_sp0/resume.pdf
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_skills_subset_found_in_fu0/resume.pdf
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Jane Doe'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'John Michael Smith'
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: jane@gmail.com
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Jane Doe'
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: http://linkedin.com
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Alice Brown'
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: https://github.com/praveen
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Mary-Jane Watson'
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user@mail.company.co.uk'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user+tag@example.com'
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.email.regex_email | RegexEmailExtractor: empty or invalid input
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.email.regex_email | RegexEmailExtractor: empty or invalid input
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'primary@test.com'
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['machine learning']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['aws']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['python']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.keyword_skills | KeywordSkillsExtractor: empty or invalid input
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.keyword_skills | KeywordSkillsExtractor: empty or invalid input
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['aws']
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'CNN' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SVM' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Random Forest' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Flask' [ORG]
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 34 skills: ['aws', 'aws ec2', 'azure', 'bert', 'cnn', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor: empty or invalid input
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor: empty or invalid input
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SQL' [ORG]
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 2 skills: ['aws', 'docker']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 85 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=5
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 89 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: https://github.com/praveen
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 3 skills: ['aws', 'docker', 'machine learning']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=3
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 84 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'AI Machine Learning Engineer'
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['machine learning']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='AI Machine Learning Engineer', email='', skills=1
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 94 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=0
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor.extract() called with empty text
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor.extract() called with empty text
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 85 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=5
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_happy_path_returns_resume0/resume.pdf
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_resume_data0/blank.pdf
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.framework.main | No text extracted from: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_resume_data0/blank.pdf
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_pdf_framework_calls_parse0/resume.pdf
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_word_framework_returns_re0/resume.docx
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 1011 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: PROFESSIONAL SUMMARY
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 30 skills: ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': '', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'cnn', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'random forest', 'redshift', 'rest', 'snowflake', 'spark', 'svm', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: auto-detecting parser for 'resume.pdf'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'resume.pdf'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: auto-detecting parser for 'resume.docx'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating WordParser for 'resume.docx'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: custom build with parser=PDFParser, extractors=['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:01:25 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:01:25 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.base | File not found: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_on_file_not_found0/ghost.pdf
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.parsers.base | File is empty: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_on_empty_file0/empty.pdf
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.base | Unsupported extension '.txt' for PDFParser
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_single_page_pdf0/resume.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_single_page_pdf0/resume.pdf
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 30 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 30 chars total
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_multi_page_pdf0/multi.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_multi_page_pdf0/multi.pdf
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 23 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 22 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 2 pages, 47 chars total
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_for_no_text0/notext.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_for_no_text0/notext.pdf
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.parsers.pdf | Page 1: no text extracted
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 0 chars total
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_for_zero_pa0/empty_pages.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_for_zero_pa0/empty_pages.pdf
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.parsers.pdf | PDF has no pages: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_returns_empty_for_zero_pa0/empty_pages.pdf
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_skips_bad_page_continues0/badpage.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_skips_bad_page_continues0/badpage.pdf
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.parsers.pdf | Page 1 failed: Page corrupted
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 16 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 2 pages, 16 chars total
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_parse_error_on_cor0/corrupt.pdf (13 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_parse_error_on_cor0/corrupt.pdf
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.pdf | PDFParser failed on '/private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_parse_error_on_cor0/corrupt.pdf': PDF read error
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.base | File not found: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_on_file_not_found1/ghost.docx
+2026-02-25 10:01:25 | WARNING  | src.resume_parser.parsers.base | File is empty: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_raises_on_empty_file1/empty.docx
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.base | Unsupported extension '.pdf' for WordParser
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_paragraphs_only0/resume.docx (12 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_paragraphs_only0/resume.docx
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 3 paragraphs, 0 tables, 40 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_tables0/resume.docx (12 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_parse_tables0/resume.docx
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 0 paragraphs, 1 tables, 13 chars
+2026-02-25 10:01:25 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_skips_empty_paragraphs0/resume.docx (12 bytes)
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-0/test_skips_empty_paragraphs0/resume.docx
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 2 paragraphs, 0 tables, 8 chars
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'resume.pdf'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating WordParser for 'resume.docx'
+2026-02-25 10:01:25 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'RESUME.PDF'
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.factory | No parser for extension '.txt'. Supported: ['.pdf', '.docx']
+2026-02-25 10:01:25 | ERROR    | src.resume_parser.parsers.factory | No parser for extension '.odt'. Supported: ['.pdf', '.docx']
+2026-02-25 10:11:14 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 819 chars total
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 30 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_word_full_pipeline0/Praveen_ML_Engineer.docx
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_word_full_pipeline0/Praveen_ML_Engineer.docx (12 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_word_full_pipeline0/Praveen_ML_Engineer.docx
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 23 paragraphs, 0 tables, 815 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 815 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 30 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=30
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_to_json_output_matches_sp0/resume.pdf
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_skills_subset_found_in_fu0/resume.pdf
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Jane Doe'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'John Michael Smith'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: jane@gmail.com
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Jane Doe'
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: http://linkedin.com
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Alice Brown'
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: https://github.com/praveen
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Mary-Jane Watson'
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'jane.doe@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user@mail.company.co.uk'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user+tag@example.com'
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.email.regex_email | RegexEmailExtractor: empty or invalid input
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.email.regex_email | RegexEmailExtractor: empty or invalid input
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'primary@test.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['machine learning']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['aws']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['python']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.keyword_skills | KeywordSkillsExtractor: empty or invalid input
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.keyword_skills | KeywordSkillsExtractor: empty or invalid input
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['aws']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 30 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor: empty or invalid input
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor: empty or invalid input
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SQL' [ORG]
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 2 skills: ['aws', 'docker']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 85 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=5
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 89 chars
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: https://github.com/praveen
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 3 skills: ['aws', 'docker', 'machine learning']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=3
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 84 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['machine learning']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='', skills=1
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 80 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=0
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor.extract() called with empty text
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor.extract() called with empty text
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 85 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=5
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_happy_path_returns_resume0/resume.pdf
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_resume_data0/blank.pdf
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.framework.main | No text extracted from: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_resume_data0/blank.pdf
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_pdf_framework_calls_parse0/resume.pdf
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_word_framework_returns_re0/resume.docx
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_pdf_framework_extracts_pr0/resume.pdf
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 27 skills: ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=27
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'azure', 'databricks', 'django', 'fastapi', 'gcp', 'git', 'gpt', 'jenkins', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlops', 'mongodb', 'nlp', 'python', 'pytorch', 'redshift', 'rest', 'snowflake', 'spark', 'tableau', 'tensorflow', 'xgboost']}
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: auto-detecting parser for 'resume.pdf'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'resume.pdf'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: auto-detecting parser for 'resume.docx'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating WordParser for 'resume.docx'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: custom build with parser=PDFParser, extractors=['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:11:15 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:11:15 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.base | File not found: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_on_file_not_found0/ghost.pdf
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.parsers.base | File is empty: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_on_empty_file0/empty.pdf
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.base | Unsupported extension '.txt' for PDFParser
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_single_page_pdf0/resume.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_single_page_pdf0/resume.pdf
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 30 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 30 chars total
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_multi_page_pdf0/multi.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_multi_page_pdf0/multi.pdf
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 23 chars
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 22 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 2 pages, 47 chars total
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_for_no_text0/notext.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_for_no_text0/notext.pdf
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.parsers.pdf | Page 1: no text extracted
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 0 chars total
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_for_zero_pa0/empty_pages.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_for_zero_pa0/empty_pages.pdf
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.parsers.pdf | PDF has no pages: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_returns_empty_for_zero_pa0/empty_pages.pdf
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_skips_bad_page_continues0/badpage.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_skips_bad_page_continues0/badpage.pdf
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.parsers.pdf | Page 1 failed: Page corrupted
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 16 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 2 pages, 16 chars total
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_parse_error_on_cor0/corrupt.pdf (13 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_parse_error_on_cor0/corrupt.pdf
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.pdf | PDFParser failed on '/private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_parse_error_on_cor0/corrupt.pdf': PDF read error
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.base | File not found: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_on_file_not_found1/ghost.docx
+2026-02-25 10:11:15 | WARNING  | src.resume_parser.parsers.base | File is empty: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_raises_on_empty_file1/empty.docx
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.base | Unsupported extension '.pdf' for WordParser
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_paragraphs_only0/resume.docx (12 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_paragraphs_only0/resume.docx
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 3 paragraphs, 0 tables, 40 chars
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_tables0/resume.docx (12 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_parse_tables0/resume.docx
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 0 paragraphs, 1 tables, 13 chars
+2026-02-25 10:11:15 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_skips_empty_paragraphs0/resume.docx (12 bytes)
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-1/test_skips_empty_paragraphs0/resume.docx
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 2 paragraphs, 0 tables, 8 chars
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'resume.pdf'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating WordParser for 'resume.docx'
+2026-02-25 10:11:15 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'RESUME.PDF'
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.factory | No parser for extension '.txt'. Supported: ['.pdf', '.docx']
+2026-02-25 10:11:15 | ERROR    | src.resume_parser.parsers.factory | No parser for extension '.odt'. Supported: ['.pdf', '.docx']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.llm_skills | spaCy NER model loaded successfully
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_pdf_full_pipeline0/Praveen_ML_Engineer.pdf
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 819 chars total
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_word_full_pipeline0/Praveen_ML_Engineer.docx
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_word_full_pipeline0/Praveen_ML_Engineer.docx (12 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_word_full_pipeline0/Praveen_ML_Engineer.docx
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 23 paragraphs, 0 tables, 815 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 815 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_to_json_output_matches_sp0/resume.pdf
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_skills_subset_found_in_fu0/resume.pdf
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Jane Doe'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'John Michael Smith'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: jane@gmail.com
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Jane Doe'
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: http://linkedin.com
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Alice Brown'
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: https://github.com/praveen
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | RegexNameExtractor: empty or invalid input
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Mary-Jane Watson'
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'jane.doe@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user@mail.company.co.uk'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user+tag@example.com'
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.email.regex_email | RegexEmailExtractor: empty or invalid input
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.email.regex_email | RegexEmailExtractor: empty or invalid input
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'user@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'primary@test.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 2 skills: ['deep learning', 'machine learning']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 3 skills: ['aws', 'docker', 'python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 1 skills: ['python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.keyword_skills | KeywordSkillsExtractor: empty or invalid input
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.keyword_skills | KeywordSkillsExtractor: empty or invalid input
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 3 skills: ['aws', 'docker', 'python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'MLOps' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'TensorFlow' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'XGBoost' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'NLP' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'LLM' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GPT' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'BERT' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'GCP' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'REST' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS EC2' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Kubernetes' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'PyTorch' [ORG]
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor: empty or invalid input
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor: empty or invalid input
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'SQL' [ORG]
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'Docker' [PRODUCT]
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.skills.llm_skills | NER hit: 'AWS' [ORG]
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 3 skills: ['aws', 'docker', 'python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.llm_skills | LLMSkillsExtractor (NER+Keyword) extracted 3 skills: ['aws', 'docker', 'python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 85 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=5
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 89 chars
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: praveens272807@gmail.com
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.extractors.name.regex_name | Skipping non-name line: https://github.com/praveen
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.name.regex_name | Name not found in first 5 lines
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 4 skills: ['aws', 'docker', 'machine learning', 'python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='', email='praveens272807@gmail.com', skills=4
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 84 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.extractors.email.regex_email | Email not found in resume text
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'kubernetes', 'machine learning', 'python']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='', skills=5
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 80 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 0 skills: []
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=0
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor.extract() called with empty text
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor.extract() called with empty text
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 85 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 5 skills: ['aws', 'docker', 'machine learning', 'python', 'sql']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=5
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_happy_path_returns_resume0/resume.pdf
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_resume_data0/blank.pdf
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.framework.main | No text extracted from: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_resume_data0/blank.pdf
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_pdf_framework_calls_parse0/resume.pdf
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_word_framework_returns_re0/resume.docx
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=MagicMock
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() called: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_pdf_framework_extracts_pr0/resume.pdf
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Starting field extraction on 819 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.name.regex_name | Name extracted: 'Praveen S'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.email.regex_email | Email extracted: 'praveens272807@gmail.com'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.extractors.skills.keyword_skills | KeywordSkills extracted 40 skills: ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | Extraction complete: name='Praveen S', email='praveens272807@gmail.com', skills=40
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | parse_resume() success: {'name': 'Praveen S', 'email': 'praveens272807@gmail.com', 'skills': ['aws', 'aws ec2', 'azure', 'bert', 'databricks', 'django', 'docker', 'fastapi', 'flask', 'gcp', 'git', 'gpt', 'grafana', 'graphql', 'jenkins', 'jira', 'kafka', 'keras', 'kibana', 'kubernetes', 'llm', 'machine learning', 'mlflow', 'mlops', 'mongodb', 'mysql', 'nlp', 'openai', 'postgresql', 'python', 'pytorch', 'redshift', 'rest', 'scikit-learn', 'snowflake', 'spark', 'tableau', 'tensorflow', 'transformers', 'xgboost']}
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building Word framework
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: auto-detecting parser for 'resume.pdf'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'resume.pdf'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: auto-detecting parser for 'resume.docx'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating WordParser for 'resume.docx'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=WordParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: custom build with parser=PDFParser, extractors=['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.builder | FrameworkBuilder: building PDF framework
+2026-02-25 10:15:27 | INFO     | src.resume_parser.coordinator.resume_coordinator | ResumeExtractor initialized with extractors: ['name', 'email', 'skills']
+2026-02-25 10:15:27 | INFO     | src.resume_parser.framework.main | ResumeParserFramework ready: parser=PDFParser
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.base | File not found: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_on_file_not_found0/ghost.pdf
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.parsers.base | File is empty: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_on_empty_file0/empty.pdf
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.base | Unsupported extension '.txt' for PDFParser
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_single_page_pdf0/resume.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_single_page_pdf0/resume.pdf
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 30 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 30 chars total
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_multi_page_pdf0/multi.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_multi_page_pdf0/multi.pdf
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.pdf | Page 1: extracted 23 chars
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 22 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 2 pages, 47 chars total
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_for_no_text0/notext.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_for_no_text0/notext.pdf
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.parsers.pdf | Page 1: no text extracted
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 1 pages, 0 chars total
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_for_zero_pa0/empty_pages.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_for_zero_pa0/empty_pages.pdf
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.parsers.pdf | PDF has no pages: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_returns_empty_for_zero_pa0/empty_pages.pdf
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_skips_bad_page_continues0/badpage.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_skips_bad_page_continues0/badpage.pdf
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.parsers.pdf | Page 1 failed: Page corrupted
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.pdf | Page 2: extracted 16 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | PDF parsed: 2 pages, 16 chars total
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_parse_error_on_cor0/corrupt.pdf (13 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.pdf | Parsing PDF: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_parse_error_on_cor0/corrupt.pdf
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.pdf | PDFParser failed on '/private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_parse_error_on_cor0/corrupt.pdf': PDF read error
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.base | File not found: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_on_file_not_found1/ghost.docx
+2026-02-25 10:15:27 | WARNING  | src.resume_parser.parsers.base | File is empty: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_raises_on_empty_file1/empty.docx
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.base | Unsupported extension '.pdf' for WordParser
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_paragraphs_only0/resume.docx (12 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_paragraphs_only0/resume.docx
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 3 paragraphs, 0 tables, 40 chars
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_tables0/resume.docx (12 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_parse_tables0/resume.docx
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 0 paragraphs, 1 tables, 13 chars
+2026-02-25 10:15:27 | DEBUG    | src.resume_parser.parsers.base | File validated: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_skips_empty_paragraphs0/resume.docx (12 bytes)
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Parsing Word doc: /private/var/folders/63/5zybp5hd7z589dbh3zm0h6th0000gn/T/pytest-of-praveenkumarsravanam/pytest-2/test_skips_empty_paragraphs0/resume.docx
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.word | Word doc parsed: 2 paragraphs, 0 tables, 8 chars
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'resume.pdf'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating WordParser for 'resume.docx'
+2026-02-25 10:15:27 | INFO     | src.resume_parser.parsers.factory | ParserFactory: creating PDFParser for 'RESUME.PDF'
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.factory | No parser for extension '.txt'. Supported: ['.pdf', '.docx']
+2026-02-25 10:15:27 | ERROR    | src.resume_parser.parsers.factory | No parser for extension '.odt'. Supported: ['.pdf', '.docx']
